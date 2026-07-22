@@ -36,7 +36,8 @@ The dataset contains rainfall measurements collected from multiple locations wit
 - Rainfall observation points successfully displayed on the map.
 - Spatial distribution of rainfall visualized using QGIS.
 - Project prepared for further GIS analysis and heatmap generation.
-- ![Uploading image.png…]()
+- <img width="1166" height="836" alt="image" src="https://github.com/user-attachments/assets/ebbdff63-e704-42c0-b824-30a14820a582" />
+
 
 
 ## 📁 Project Files
